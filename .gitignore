@@ -1,0 +1,28 @@
+# === VARIABLES DE ENTORNO ===
+.env
+.env.local
+.env.production
+
+# === DEPENDENCIES ===
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === BUILD ===
+dist/
+build/
+*.log
+
+# === HOSTINGER ===
+*.bak
